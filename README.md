@@ -14,6 +14,6 @@ Try the demo
 1. Connect the wearable and move each sensor separately. Check that the neck, middle and lower readings respond in that order.
 2. Fasten the sensors, capture the two calibration poses and switch to the side view.
 3. Round the upper back and hold it. Then return upright and bend at the hips to pick up a pen. Watch which segments move together and record whether either movement triggers an alert.
-[Wiring and build instructions](BUILD.md) · [Demo checklist](Testing/JudgesDemo.md) · [Print files and CAD](Hardware/) · [ESP32 firmware](PostureWearable/) · [Android app](AndroidApp/)
+[Wiring and build instructions](BUILD.md) · [Demo checklist](Testing/JudgesDemo.md) · [Print files and CAD](/3D MODEL_FUSION 360_POSTURE _WEARABLE.step) · [ESP32 firmware](PostureWearable/) · [Android app](AndroidApp/)
 Current status
 I've printed and worn the collar, and the earlier app connected to the prototype over Bluetooth. The orientation and packet checks passed for this three-sensor revision. The full Android and firmware builds still need verification. My next test is to count missed slouches and false alerts during ordinary movements, starting with the pen test above.
