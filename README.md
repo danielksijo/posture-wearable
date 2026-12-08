@@ -2,15 +2,23 @@
 
 A posture tracker for long study sessions and desk work. I built it for a familiar moment: you look up from a laptop after an hour and realise you have been leaning forward, but you have no idea for how long. The collar follows movement at three points along the back. The Android app shows when you drift away from your usual posture, how long it lasts, and how your day adds up.
 
-![CAD assembly of the open collar and the electronics case at the nape](Hardware/Assembly.png)
+## The prototype in use
 
-Our team built this prototype around a question a watch on your wrist has limited information to answer: as you settle into desk work, which parts of your back gradually lean forward?
+| Worn at the desk | Side view |
+| --- | --- |
+| <img src="docs/media/collar.webp" width="290" alt="Rear view of the neck collar and sensors on the shirt"> | <img src="docs/media/worn.webp" width="290" alt="Side view showing how the USB-powered collar sits at the nape"> |
 
-## Inside the Android app
+The open collar carries the electronics at the base of the neck. The ribbon follows the shirt down the back. Comparing tilt at three points lets us see where a sustained lean starts during a study session.
 
-![Illustrated example of daily progress and goals, showing 18 of 30 minutes and a three-day streak](docs/media/app-preview.png)
+## What the wearer sees
 
-Illustrated preview with example numbers. During a session the live figure follows the three sensors. Afterwards, Goals puts the session in context: today's minutes, consecutive goal days, and the past week. [Android APK](posture-wearable-three-imu.apk) · [App source](AndroidApp/)
+| Live posture | Weekly insights |
+| --- | --- |
+| <img src="docs/media/live.webp" width="270" alt="Android live 3D figure with one IMU connected"> | <img src="docs/media/insights.webp" width="270" alt="Weekly posture summary recorded on the phone"> |
+| This capture shows a one-sensor session. The wearer can rotate the figure to inspect the tilt from the side. | The app groups recorded time into acceptable, tilted and moving periods. The chart lets the wearer compare days. |
+
+[Android APK](posture-wearable-three-imu.apk) · [App source](AndroidApp/) · [Collar assembly](Hardware/Assembly.png)
+
 ## A study session with the tracker
 
 Before sitting down, I put on the collar, secure the two lower sensors and connect the app. I record my comfortable upright position and a forward bend. During the session I can glance at the side view to see where my back has tilted. When forward flexion persists beyond the configured delay, the tracker can flag it.
