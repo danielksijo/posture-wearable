@@ -1,6 +1,6 @@
 # Posture Wearable
 
-A posture tracker for long study sessions and desk work. I built it for a familiar moment: you look up from a laptop after an hour and realise you have been leaning forward, but you have no idea for how long. The collar follows movement at three points along the back. The Android app shows when you drift away from your usual posture, how long it lasts, and how your day adds up.
+A wearable posture tracker for students and IT employees who spend long hours at a desk. I built it for a familiar moment: you look up from a laptop after an hour and realise you have been leaning forward, but you have no idea for how long. The collar follows movement at three points along the back. The Android app shows when you drift away from your usual posture, how long it lasts, and how your day adds up.
 
 ## The prototype in use
 
@@ -19,7 +19,7 @@ The open collar carries the electronics at the base of the neck. The ribbon foll
 
 [Android APK](posture-wearable-three-imu.apk) · [App source](AndroidApp/) · [Collar assembly](Hardware/Assembly.png)
 
-## A study session with the tracker
+## A study or work session with the tracker
 
 Before sitting down, I put on the collar, secure the two lower sensors and connect the app. I record my comfortable upright position and a forward bend. During the session I can glance at the side view to see where my back has tilted. When forward flexion persists beyond the configured delay, the tracker can flag it.
 
@@ -69,6 +69,11 @@ Start with the collar on the table. Move each sensor once so the audience can se
 
 I’ve printed and worn the collar, and the earlier app connected to the wearable over Bluetooth. The three-sensor revision has recorded software checks for tilt direction and packet handling. The complete app and firmware build still needs verification. The next on-body test is a desk session with timed periods of upright sitting, sustained forward leaning and ordinary movement. Comparing those notes with the app history will show how often reminders arrive early, late or during a movement that should pass.
 
+## How a company could use it
+
+An IT company could rent a batch of trackers for employees who want to try one during their usual workday. Each person would fit a collar, calibrate it and use the app on their own phone to review their posture and set a daily goal. A student could use the same tracker during lectures or revision.
+
+For a first workplace pilot, we would lend units to volunteers for two weeks and ask about fit, useful reminders and how often they chose to wear it. The company could use anonymous feedback to decide whether to rent more units. Bulk rental is a proposed business model. Pricing, cleaning between users and support costs still need testing.
 ## From prototype to everyday wearable
 
 | Next version | How we would decide it is ready |
