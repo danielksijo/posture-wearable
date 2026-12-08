@@ -4,6 +4,13 @@ A posture tracker for long study sessions and desk work. I built it for a famili
 
 ![CAD assembly of the open collar and the electronics case at the nape](Hardware/Assembly.png)
 
+Our team built this prototype around a question a watch on your wrist has limited information to answer: as you settle into desk work, which parts of your back gradually lean forward?
+
+## Inside the Android app
+
+![Illustrated example of daily progress and goals, showing 18 of 30 minutes and a three-day streak](docs/media/app-preview.png)
+
+Illustrated preview with example numbers. During a session the live figure follows the three sensors. Afterwards, Goals puts the session in context: today's minutes, consecutive goal days, and the past week. [Android APK](posture-wearable-three-imu.apk) · [App source](AndroidApp/)
 ## A study session with the tracker
 
 Before sitting down, I put on the collar, secure the two lower sensors and connect the app. I record my comfortable upright position and a forward bend. During the session I can glance at the side view to see where my back has tilted. When forward flexion persists beyond the configured delay, the tracker can flag it.
@@ -53,3 +60,12 @@ Start with the collar on the table. Move each sensor once so the audience can se
 ## Where the prototype stands
 
 I’ve printed and worn the collar, and the earlier app connected to the wearable over Bluetooth. The three-sensor revision has recorded software checks for tilt direction and packet handling. The complete app and firmware build still needs verification. The next on-body test is a desk session with timed periods of upright sitting, sustained forward leaning and ordinary movement. Comparing those notes with the app history will show how often reminders arrive early, late or during a movement that should pass.
+
+## From prototype to everyday wearable
+
+| Next version | How we would decide it is ready |
+| --- | --- |
+| A smaller PCB, rechargeable battery and removable, washable fabric sensor strip | Measure weight and runtime, then check whether the sensors stay aligned through a full study session. |
+| A quiet vibration reminder with a snooze control | Compare reminders with a wearer's session notes and count unwanted alerts per hour, including ordinary reaches and breaks. |
+| A repeatable fit and calibration guide | Have first-time users fit the device independently and repeat the same movements after removing and refitting it. |
+| A student and desk-worker pilot | Track comfort, charging frequency and repeat use across several days. Use those observations and actual assembly costs to set the next design targets. |
