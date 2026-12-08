@@ -1,0 +1,4 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/wearable_base" />
+    <foreground android:drawable="@drawable/wearable_icon" />
+</adaptive-icon>

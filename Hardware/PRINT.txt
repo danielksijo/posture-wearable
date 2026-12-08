@@ -1,0 +1,1 @@
+Medium rigid PLA, A1 mini, 0.4 mm nozzle. Open each numbered project independently. Slice Plate and review Preview before printing. Plate 1 contains one collar. Plate 2 contains one nape tray, one ESP lid, three MPU lids and two lower trays. If importing single STLs use these quantities. The pivot uses a 25.5 mm piece of 1.75 mm PLA filament.

@@ -1,0 +1,12 @@
+<resources>
+    <color name="wearable_base">#070B14</color>
+    <style name="AppTheme" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/wearable_base</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/wearable_icon</item>
+        <item name="postSplashScreenTheme">@style/ContentTheme</item>
+    </style>
+    <style name="ContentTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/wearable_base</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
